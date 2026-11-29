@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-11-28T05:10:09+00:00",
+  "fetched_at": "2026-11-29T05:10:09+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,21 +13,21 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 131
+      "count": 132
     },
     "eu_now": {
       "ok": true,
-      "count": 105,
+      "count": 123,
       "upcoming": 2,
       "cast": 20,
-      "temporary": 83
+      "temporary": 101
     }
   },
-  "open_count": 156,
+  "open_count": 157,
   "luxembourg_count": 35,
   "section_counts": {
     "epso": 3,
-    "temporary": 131,
+    "temporary": 132,
     "cast": 20,
     "upcoming": 2
   },
@@ -1039,6 +1039,19 @@
       "deadline": "2026-12-11T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/administrative-agent-34_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary - to the Unit",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-11T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-unit-2_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
