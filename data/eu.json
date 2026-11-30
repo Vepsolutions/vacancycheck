@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-11-29T05:10:09+00:00",
+  "fetched_at": "2026-11-30T05:10:08+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,7 +13,7 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 132
+      "count": 131
     },
     "eu_now": {
       "ok": true,
@@ -23,28 +23,15 @@
       "temporary": 101
     }
   },
-  "open_count": 157,
+  "open_count": 156,
   "luxembourg_count": 35,
   "section_counts": {
     "epso": 3,
-    "temporary": 132,
+    "temporary": 131,
     "cast": 20,
     "upcoming": 2
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Legal Officer",
-      "institution": "European Union Agency for Railways (ERA)",
-      "grade": "AD 5",
-      "contract_type": "Temporary staff",
-      "location": "Valenciennes, France",
-      "deadline": "2026-11-29T22:59:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/legal-officer-11_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
