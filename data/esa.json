@@ -1,9 +1,9 @@
 {
   "job": "esa",
-  "fetched_at": "2026-12-01T05:10:05+00:00",
+  "fetched_at": "2026-12-02T05:10:05+00:00",
   "source": "https://jobs.esa.int/search/",
   "employer": "ESA",
-  "open_count": 26,
+  "open_count": 24,
   "in_radius_count": 0,
   "open": [
     {
@@ -47,6 +47,16 @@
       "in_radius": false
     },
     {
+      "title": "Lead System Security Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
+      "location": "Noordwijk, NL",
+      "contract": "Fixed-Term",
+      "closing_text": "17 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-17T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
       "title": "Lead Galileo PRS Receiver Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-Galileo-PRS-Receiver-Engineer/1460751933/",
       "location": "Noordwijk, NL",
@@ -63,16 +73,6 @@
       "contract": "Fixed-Term",
       "closing_text": "16 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-16T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead System Security Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
-      "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "17 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-17T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -127,12 +127,22 @@
       "in_radius": false
     },
     {
-      "title": "Copernicus Sentinel-2 NG Instrument Optical and Performance Lead Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Copernicus-Sentinel-2-NG-Instrument-Optical-and-Performance-Lead-Engineer/1449842733/",
+      "title": "FORUM Project Manager",
+      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
       "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "1 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-01T22:59:00Z",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Earth Observation Campaign Scientist",
+      "url": "https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -147,28 +157,8 @@
       "in_radius": false
     },
     {
-      "title": "FORUM Project Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-10T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "Head of the Quality and Supply Chain Management Division",
       "url": "https://jobs.esa.int/job/Noordwijk-Head-of-the-Quality-and-Supply-Chain-Management-Division/1459040633/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-10T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Earth Observation Campaign Scientist",
-      "url": "https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 December 2026 23:59 CET/CEST",
@@ -237,16 +227,6 @@
       "in_radius": false
     },
     {
-      "title": "Electric Propulsion Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "2 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-02T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "Head of the Space Debris Office",
       "url": "https://jobs.esa.int/job/Darmstadt-Head-of-the-Space-Debris-Office/1456470233/",
       "location": "Darmstadt, DE",
@@ -257,12 +237,12 @@
       "in_radius": false
     },
     {
-      "title": "Thermal/Cryogenics Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-ThermalCryogenics-Engineer/1455956033/",
+      "title": "Electric Propulsion Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Electric-Propulsion-Engineer/1456370933/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
-      "closing_text": "1 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-01T22:59:00Z",
+      "closing_text": "2 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-02T22:59:00Z",
       "posted": null,
       "in_radius": false
     }

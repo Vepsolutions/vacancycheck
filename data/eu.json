@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-01T05:10:06+00:00",
+  "fetched_at": "2026-12-02T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,7 +13,7 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 131
+      "count": 127
     },
     "eu_now": {
       "ok": true,
@@ -23,119 +23,15 @@
       "temporary": 94
     }
   },
-  "open_count": 156,
-  "luxembourg_count": 36,
+  "open_count": 152,
+  "luxembourg_count": 37,
   "section_counts": {
     "epso": 3,
-    "temporary": 131,
+    "temporary": 127,
     "cast": 20,
     "upcoming": 2
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Case Handler Officer - Infringements",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/case-handler-officer-4_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Budget Officer",
-      "institution": "Eurojust",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "The Hague, Netherlands",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/budget-officer-3_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Information Technology Assistant - IT Security Assistant – Endpoint Security",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "AST 5",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/information-technology-assistant_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Legal and Policy Officer",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/legal-and-policy-officer-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Deputy Head of Operational and Technical Assistance Unit",
-      "institution": "European Union Agency for Asylum (EUAA)",
-      "grade": "AD 9",
-      "contract_type": "Temporary staff",
-      "location": "Valletta, Malta",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/deputy-head-operational-and-technical-assistance-unit_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Press and Communications Officer",
-      "institution": "European Union Agency for Asylum (EUAA)",
-      "grade": "AD 5",
-      "contract_type": "Temporary staff",
-      "location": "Valletta, Malta",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/press-and-communications-officer_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Head of Coordination Sector",
-      "institution": "European Union Agency for Asylum (EUAA)",
-      "grade": "AD 8",
-      "contract_type": "Temporary staff",
-      "location": "Valletta, Malta",
-      "deadline": "2026-12-01T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/head-coordination-sector_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Senior Specialist - Head of Team - 24/7 Operational Centre",
-      "institution": "European Union Agency for Law Enforcement Cooperation (Europol)",
-      "grade": "AD 7",
-      "contract_type": "Temporary staff",
-      "location": "The Hague, Netherlands",
-      "deadline": "2026-12-01T22:59:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/senior-specialist-head-team-247-operational-centre_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
@@ -369,19 +265,6 @@
       "deadline": "2026-12-04T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/translator-0_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Policy Officer",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-04T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/policy-officer-19_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -953,6 +836,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Archivist/Documentalist",
+      "institution": "European Commission",
+      "grade": "AST 1 - AST 9",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-11T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/archivistdocumentalist_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Market infrastructure specialist",
       "institution": "European Central Bank (ECB)",
       "grade": null,
@@ -974,6 +870,19 @@
       "deadline": "2026-12-11T22:59:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-11_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Security Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-13T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/security-officer-0_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1104,6 +1013,19 @@
       "deadline": "2026-12-14T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/project-officer-13_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Finance and Contracts Assistant - Finance and Contracts Assistant",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "AST 1 - AST 9",
+      "contract_type": "Permanent official",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-14T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/finance-and-contracts-assistant-6_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1330,6 +1252,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Head of Sector - Budget Coordination and Support",
+      "institution": "Eurojust",
+      "grade": "AD 7",
+      "contract_type": "Temporary staff",
+      "location": "The Hague, Netherlands",
+      "deadline": "2026-12-23T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/head-sector-2_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Senior Policy Expert",
       "institution": "European Banking Authority (EBA)",
       "grade": "AD 7 - AD 8",
@@ -1403,6 +1338,19 @@
       "deadline": "2027-01-06T10:59:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/security-officer_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Administrator - Occupational Health and Safety Team",
+      "institution": "Court of Justice of the European Union (CJEU)",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Luxembourg, Luxembourg",
+      "deadline": "2027-01-06T16:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/administrator_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
