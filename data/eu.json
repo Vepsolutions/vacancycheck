@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-02T05:10:05+00:00",
+  "fetched_at": "2026-12-03T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,90 +13,25 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 127
+      "count": 130
     },
     "eu_now": {
       "ok": true,
-      "count": 116,
+      "count": 114,
       "upcoming": 2,
       "cast": 20,
-      "temporary": 94
+      "temporary": 92
     }
   },
-  "open_count": 152,
-  "luxembourg_count": 37,
+  "open_count": 155,
+  "luxembourg_count": 36,
   "section_counts": {
     "epso": 3,
-    "temporary": 127,
+    "temporary": 130,
     "cast": 20,
     "upcoming": 2
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-02T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-23_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Language Editor - Irish language",
-      "institution": "European Commission",
-      "grade": "AST 1 - AST 3",
-      "contract_type": "Temporary staff",
-      "location": "Luxembourg, Luxembourg",
-      "deadline": "2026-12-02T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/language-editor-irish-language_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Information and Communication Agent",
-      "institution": "European Commission",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-02T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/information-and-communication-agent-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Coordination Officer - combatting antisemitism and fostering Jewish life",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 11",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-02T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/coordination-officer-0_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Administrative Agent",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-02T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/administrative-agent-28_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
@@ -218,32 +153,6 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
-      "title": "Team Leader - Principal Risk Officer",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 11",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-03T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/team-leader-0_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Team Leader - Principal Operations Officer",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 11",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-03T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/team-leader-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
       "title": "Translator",
       "institution": "European Commission",
       "grade": "FG IV",
@@ -265,6 +174,19 @@
       "deadline": "2026-12-04T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/translator-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Officer",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-04T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-19_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -421,6 +343,32 @@
       "deadline": "2026-12-07T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/case-handler-officer-5_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Team Leader - Principal Risk Officer",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 11",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-07T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/team-leader-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Team Leader - Principal Operations Officer",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 11",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-07T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/team-leader-1_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1109,6 +1057,45 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Secretary",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-15T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-31_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary - to the Unit",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-15T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-unit-3_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-15T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-33_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Finance analysts - budgeting and controlling",
       "institution": "European Central Bank (ECB)",
       "grade": null,
@@ -1117,6 +1104,32 @@
       "deadline": "2026-12-15T22:59:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/finance-analysts_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Programme Manager - EU policies",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-16T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/programme-manager-eu-policies_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "HRM Assistant - Selection and Recruitment",
+      "institution": "European Commission",
+      "grade": "AST 1 - AST 3",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-16T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/hrm-assistant-1_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1156,6 +1169,32 @@
       "deadline": "2026-12-17T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/head-sector-1_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary",
+      "institution": "European Commission",
+      "grade": "FG II",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-17T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-32_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Document Management Agent",
+      "institution": "European Commission",
+      "grade": "FG II",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-17T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/document-management-agent-1_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
