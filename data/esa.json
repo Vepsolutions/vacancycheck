@@ -1,15 +1,55 @@
 {
   "job": "esa",
-  "fetched_at": "2026-12-03T05:10:04+00:00",
+  "fetched_at": "2026-12-04T05:10:05+00:00",
   "source": "https://jobs.esa.int/search/",
   "employer": "ESA",
-  "open_count": 22,
+  "open_count": 24,
   "in_radius_count": 0,
   "open": [
     {
+      "title": "IT Platform Manager",
+      "url": "https://jobs.esa.int/job/Noordwijk-IT-Platform-Manager/1463112333/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": null,
+      "deadline": null,
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "EO Atmospheric Scientist",
+      "url": "https://jobs.esa.int/job/Frascati-EO-Atmospheric-Scientist/1462958633/",
+      "location": "Frascati, IT",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "7 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-07T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Soils and Minerals Applications Scientist",
+      "url": "https://jobs.esa.int/job/Frascati-Soils-and-Minerals-Applications-Scientist/1463072633/",
+      "location": "Frascati, IT",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Solar Generator Engineer (2 Positions)",
+      "url": "https://jobs.esa.int/job/Noordwijk-Solar-Generator-Engineer-%282-Positions%29/1463135233/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "31 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-31T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
       "title": "Member State and Programmatic Coordinator",
       "url": "https://jobs.esa.int/job/Paris-Member-State-and-Programmatic-Coordinator/1462657833/",
-      "location": "Noordwijk, NL • Villanueva de la Cañada, ES • Paris, FR",
+      "location": "Villanueva de la Cañada, ES • Noordwijk, NL • Paris, FR",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "6 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-06T22:59:00Z",
@@ -47,6 +87,16 @@
       "in_radius": false
     },
     {
+      "title": "Lead User Terminal Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
+      "location": "Noordwijk, NL",
+      "contract": "Fixed-Term",
+      "closing_text": "17 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-17T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
       "title": "Lead System Security Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
       "location": "Noordwijk, NL",
@@ -59,16 +109,6 @@
     {
       "title": "Lead Galileo PRS Receiver Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-Galileo-PRS-Receiver-Engineer/1460751933/",
-      "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "17 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-17T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead User Terminal Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
       "location": "Noordwijk, NL",
       "contract": "Fixed-Term",
       "closing_text": "17 December 2026 23:59 CET/CEST",
@@ -98,7 +138,7 @@
     },
     {
       "title": "Product Assurance and Safety Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-Product-Assurance-and-Safety-Manager/1460295433/",
+      "url": "https://jobs.esa.int/job/Noordwijk-Product-Assurance-and-Safety-Manager/1460317233/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "15 December 2026 23:59 CET/CEST",
@@ -108,7 +148,7 @@
     },
     {
       "title": "Product Assurance and Safety Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-Product-Assurance-and-Safety-Manager/1460317233/",
+      "url": "https://jobs.esa.int/job/Noordwijk-Product-Assurance-and-Safety-Manager/1460295433/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "15 December 2026 23:59 CET/CEST",
@@ -137,8 +177,8 @@
       "in_radius": false
     },
     {
-      "title": "Earth Observation Campaign Scientist",
-      "url": "https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/",
+      "title": "FORUM Project Manager",
+      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 December 2026 23:59 CET/CEST",
@@ -147,8 +187,8 @@
       "in_radius": false
     },
     {
-      "title": "FORUM Project Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
+      "title": "Head of the Quality and Supply Chain Management Division",
+      "url": "https://jobs.esa.int/job/Noordwijk-Head-of-the-Quality-and-Supply-Chain-Management-Division/1459040633/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 December 2026 23:59 CET/CEST",
@@ -177,32 +217,12 @@
       "in_radius": false
     },
     {
-      "title": "Head of the Quality and Supply Chain Management Division",
-      "url": "https://jobs.esa.int/job/Noordwijk-Head-of-the-Quality-and-Supply-Chain-Management-Division/1459040633/",
+      "title": "Earth Observation Campaign Scientist",
+      "url": "https://jobs.esa.int/job/Noordwijk-Earth-Observation-Campaign-Scientist/1458757833/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-10T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead Commercial Industrialisation Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-Commercial-Industrialisation-Engineer/1456759533/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "3 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-03T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Head of the Digital Strategy and Enablement Office",
-      "url": "https://jobs.esa.int/job/Noordwijk-Head-of-the-Digital-Strategy-and-Enablement-Office/1456850033/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "3 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-03T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
