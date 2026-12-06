@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-05T05:10:21+00:00",
+  "fetched_at": "2026-12-06T05:10:07+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -17,10 +17,10 @@
     },
     "eu_now": {
       "ok": true,
-      "count": 111,
+      "count": 119,
       "upcoming": 2,
       "cast": 20,
-      "temporary": 89
+      "temporary": 97
     }
   },
   "open_count": 151,
