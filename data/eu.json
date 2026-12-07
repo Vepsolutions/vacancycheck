@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-06T05:10:07+00:00",
+  "fetched_at": "2026-12-07T05:10:08+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,7 +13,7 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 126
+      "count": 125
     },
     "eu_now": {
       "ok": true,
@@ -23,28 +23,15 @@
       "temporary": 97
     }
   },
-  "open_count": 151,
+  "open_count": 150,
   "luxembourg_count": 35,
   "section_counts": {
     "epso": 3,
-    "temporary": 126,
+    "temporary": 125,
     "cast": 20,
     "upcoming": 2
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Seconded national expert (SNE)",
-      "institution": "European Border and Coast Guard Agency (FRONTEX)",
-      "grade": null,
-      "contract_type": "Seconded national experts",
-      "location": "Warsaw, Poland",
-      "deadline": "2026-12-06T22:59:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-8_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
