@@ -1,11 +1,21 @@
 {
   "job": "esa",
-  "fetched_at": "2026-12-08T05:10:07+00:00",
+  "fetched_at": "2026-12-09T05:10:05+00:00",
   "source": "https://jobs.esa.int/search/",
   "employer": "ESA",
   "open_count": 32,
   "in_radius_count": 0,
   "open": [
+    {
+      "title": "Thermal/Cryogenics Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-ThermalCryogenics-Engineer/1455956033/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
     {
       "title": "5G System Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-5G-System-Engineer/1428607633/",
@@ -13,6 +23,16 @@
       "contract": "4 years, extendable to indefinite",
       "closing_text": "3 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-03T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Launcher Manufacturing Engineer",
+      "url": "https://jobs.esa.int/job/Paris-Launcher-Manufacturing-Engineer/1464195833/",
+      "location": "Paris, FR",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -47,16 +67,6 @@
       "in_radius": false
     },
     {
-      "title": "Lead AIV Engineer (2 Posts)",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-AIV-Engineer-%282-Posts%29/1463505333/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "15 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-15T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "Optoelectronics Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
       "location": "Noordwijk, NL",
@@ -73,6 +83,16 @@
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Lead AIV Engineer (2 Posts)",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-AIV-Engineer-%282-Posts%29/1463505333/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "15 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-15T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -119,7 +139,7 @@
     {
       "title": "Member State and Programmatic Coordinator",
       "url": "https://jobs.esa.int/job/Paris-Member-State-and-Programmatic-Coordinator/1462657833/",
-      "location": "Noordwijk, NL • Villanueva de la Cañada, ES • Paris, FR",
+      "location": "Villanueva de la Cañada, ES • Noordwijk, NL • Paris, FR",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "6 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-06T22:59:00Z",
@@ -157,26 +177,6 @@
       "in_radius": false
     },
     {
-      "title": "Radar Engineer",
-      "url": "https://jobs.esa.int/job/Darmstadt-Radar-Engineer/1460768133/",
-      "location": "Madrid, ES • Darmstadt, DE",
-      "contract": "Fixed-Term",
-      "closing_text": "16 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-16T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead System Security Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
-      "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "3 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-03T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "Lead User Terminal Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
       "location": "Noordwijk, NL",
@@ -189,6 +189,26 @@
     {
       "title": "Lead Galileo PRS Receiver Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-Galileo-PRS-Receiver-Engineer/1460751933/",
+      "location": "Noordwijk, NL",
+      "contract": "Fixed-Term",
+      "closing_text": "3 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-03T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Radar Engineer",
+      "url": "https://jobs.esa.int/job/Darmstadt-Radar-Engineer/1460768133/",
+      "location": "Madrid, ES • Darmstadt, DE",
+      "contract": "Fixed-Term",
+      "closing_text": "16 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-16T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Lead System Security Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
       "location": "Noordwijk, NL",
       "contract": "Fixed-Term",
       "closing_text": "3 January 2027 23:59 CET/CEST",
@@ -247,9 +267,29 @@
       "in_radius": false
     },
     {
+      "title": "Head of Independent Safety Office",
+      "url": "https://jobs.esa.int/job/Noordwijk-Head-of-Independent-Safety-Office/1459040333/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
       "title": "ERS-EO/Downstream Ground System Engineer",
       "url": "https://jobs.esa.int/job/Frascati-ERS-EODownstream-Ground-System-Engineer/1458807533/",
       "location": "Frascati, IT",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-10T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "FORUM Project Manager",
+      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
+      "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-10T22:59:00Z",
@@ -277,52 +317,12 @@
       "in_radius": false
     },
     {
-      "title": "FORUM Project Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-FORUM-Project-Manager/1458816433/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-10T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Head of Independent Safety Office",
-      "url": "https://jobs.esa.int/job/Noordwijk-Head-of-Independent-Safety-Office/1459040333/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-10T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "Head of the Human Exploration Department",
       "url": "https://jobs.esa.int/job/Porz-Wahn-Head-of-the-Human-Exploration-Department/1456757433/",
       "location": "Porz-Wahn, DE",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "9 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-09T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "IPMA Senior Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-IPMA-Senior-Manager/1147007201/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "8 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-08T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Thermal/Cryogenics Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-ThermalCryogenics-Engineer/1455956033/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     }
