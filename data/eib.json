@@ -1,21 +1,10 @@
 {
   "job": "eib",
-  "fetched_at": "2026-12-09T05:10:02+00:00",
+  "fetched_at": "2026-12-10T05:10:02+00:00",
   "source": "https://erecruitment.eib.org (Atom-feed)",
   "employer": "EIB Group (EIB + EIF), Luxemburg",
-  "open_count": 32,
+  "open_count": 31,
   "open": [
-    {
-      "title": "Associate Portfolio Manager - based in Luxembourg",
-      "entity": "EIB (European Investment Bank)",
-      "job_id": "111834",
-      "location": "Luxembourg (Kirchberg)",
-      "published": "2026-11-18T11:00:00.000Z",
-      "deadline": "2026-12-09T22:59:00Z",
-      "deadline_text": "Wednesday 9th December 2026",
-      "url": "https://erecruitment.eib.org/psc/hr/EIBJOBS/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&focus=Applicant&SiteId=1&JobOpeningId=111834&PostingSeq=2",
-      "summary": "Associate Portfolio Manager - based in Luxembourg. This position is based at our Luxembourg headquarters and requires regular office presence. The EIB offers you the opportunity to live and work in a truly international and multi-cultural environment. We also offer relocation support. The EIB , the European Union's bank is seeking to recruit for its Finance Directorate (FI), Treasury Department (TRES), Liquidity Management Division (LM) at its headquarters in Luxembourg, an Associate Portfolio Manager*. This is a full-time position at grade 4 for which the EIB offers a permanent contract. *internal benchmark Associate Officer Liquidity/Portfolio Management Panel interviews are anticipated for January 2027. Purpose You will manage the implementation of the Bank’s liquidity management activities in line with current policies and procedures in order to ensure the availability of sufficient liquidity at all times. On top of this, you will monitor the internal and regulatory liquidity ratios and propose investment strategies linked to the management of such ratios. You will work as part of the operational team that manages the short-term treasury portfolios (both of the EIB and of Third-Party Mandates, if needed) using the full range of secured and unsecured products. Along with the use of traditional treasury instruments, an increasingly important component of the post will be concerned with the effective trading of collateral through the execution of collateral allocation strategies for this business of the Division’s activities. All of the above to be executed according to Front Office Manual and to Financial Risk Guidelines, so to ensure that the Division contributes to the achievement of the Treasury and EIB objectives by enhancing its financial results whilst stringently adhering to the liquidity ratios and requirements of the Bank. Operating Network Key figures: Number of transactions (monthly average): 1250 Average size of portfolios managed by the division: ca. EUR 70 bn The post is qualified as “sensitive”, is submitted to a specific Code of Conduct, is located in the dealing room (secured access by badge) in an open space working environment with constant pressure. The Treasury dealing room is the working environment in close proximity to division colleagues. IT tools are as for the rest of the Bank, but also include Sungard APEX, Finance Kit, Business Objects, Reuters and Bloomberg. On call coverage for all weekends and EIB holidays in rotation with"
-    },
     {
       "title": "(Senior) Valuation Officer",
       "entity": "EIF (European Investment Fund)",

@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-09T05:10:06+00:00",
+  "fetched_at": "2026-12-10T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -9,127 +9,29 @@
   "source_status": {
     "epso": {
       "ok": true,
-      "count": 3
+      "count": 8
     },
     "eu_careers": {
       "ok": true,
-      "count": 128
+      "count": 134
     },
     "eu_now": {
       "ok": true,
-      "count": 115,
-      "upcoming": 2,
+      "count": 114,
+      "upcoming": 1,
       "cast": 20,
       "temporary": 93
     }
   },
-  "open_count": 153,
-  "luxembourg_count": 35,
+  "open_count": 163,
+  "luxembourg_count": 39,
   "section_counts": {
-    "epso": 3,
-    "temporary": 128,
+    "epso": 8,
+    "temporary": 134,
     "cast": 20,
-    "upcoming": 2
+    "upcoming": 1
   },
   "open": [
-    {
-      "source_site": "selection.eu-careers.europa.eu",
-      "type": "Vast (EPSO-examen)",
-      "section": "epso",
-      "title": "Data processing, analytics, and statistics",
-      "institution": "EU-instellingen (EPSO)",
-      "grade": "AST 3",
-      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
-      "deadline": "2026-12-09T11:00:00Z",
-      "url": "https://selection.eu-careers.europa.eu/en/apply-data-management-competition-ast3"
-    },
-    {
-      "source_site": "selection.eu-careers.europa.eu",
-      "type": "Vast (EPSO-examen)",
-      "section": "epso",
-      "title": "Librarianship and information science",
-      "institution": "EU-instellingen (EPSO)",
-      "grade": "AST 3",
-      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
-      "deadline": "2026-12-09T11:00:00Z",
-      "url": "https://selection.eu-careers.europa.eu/en/apply-data-management-competition-ast3"
-    },
-    {
-      "source_site": "selection.eu-careers.europa.eu",
-      "type": "Vast (EPSO-examen)",
-      "section": "epso",
-      "title": "Records and archives management",
-      "institution": "EU-instellingen (EPSO)",
-      "grade": "AST 3",
-      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
-      "deadline": "2026-12-09T11:00:00Z",
-      "url": "https://selection.eu-careers.europa.eu/en/apply-data-management-competition-ast3"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Policy Officer",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-09T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/policy-officer-20_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Legal Officer - Enlargement / Legal issues",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-09T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/legal-officer-14_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Finance and Contracts Assistant - Financial Initiating Agent (FIA)",
-      "institution": "European Commission",
-      "grade": "FG III",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-09T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/finance-and-contracts-assistant-5_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Administrative Assistant - AA/AIPN – Rights",
-      "institution": "European Commission",
-      "grade": null,
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-09T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/administrative-assistant-21_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "IT Officer - Strategy and Planning Officer-AI Change Management",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-09T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/it-officer-0_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
@@ -1031,6 +933,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Procurement Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-21T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/procurement-officer-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Campaign and Communication Expert",
       "institution": "European Centre for the Development of Vocational Training (Cedefop)",
       "grade": "AD 5 - AD 6",
@@ -1096,6 +1011,45 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Secretary",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-22T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-37_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Grange, Ireland",
+      "deadline": "2026-12-22T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-38_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Administrative Support Agent - Secretary Floater for the DG FISMA",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-22T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/administrative-support-agent-1_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "AML Expert",
       "institution": "EU Authority for Anti-Money Laundering and Countering the Financing of Terrorism (AMLA)",
       "grade": "FG IV",
@@ -1130,6 +1084,45 @@
       "deadline": "2026-12-23T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/it-security-officer-full-stack-developer-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "IT Business Analyst Assistant",
+      "institution": "European Commission",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-23T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/it-business-analyst-assistant-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Administrative Agent - Finance",
+      "institution": "European Commission",
+      "grade": "FG II",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-23T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/administrative-agent-finance_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Coordinator - PACT FOR THE MEDITERRANEAN",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-23T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-coordinator-3_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1382,6 +1375,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Policy Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-08T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-27_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Policy Officer - Energy Infrastructure",
       "institution": "Agency for the Cooperation of Energy Regulators (ACER)",
       "grade": "AD 5",
@@ -1455,6 +1461,19 @@
       "deadline": "2027-01-12T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/laboratory-technician-scientific-research_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Administrative Officer",
+      "institution": "European Union Agency for Asylum (EUAA)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Valletta, Malta",
+      "deadline": "2027-01-12T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/administrative-officer_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1564,6 +1583,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Facility Management Officer - Facility management engineers",
+      "institution": "European Parliament",
+      "grade": null,
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-18T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/facility-management-officer_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "TRAINEESHIP POSITIONS - 2027 - 2028 Traineeship Call",
       "institution": "Translation Centre for the Bodies of the European Union (CdT)",
       "grade": null,
@@ -1574,18 +1606,105 @@
       "url": "https://eu-careers.europa.eu/jobs/traineeship-positions_en"
     },
     {
-      "source_site": "eu-now.com (officiële link: eu-careers.europa.eu)",
-      "type": "Aangekondigd examen",
-      "section": "upcoming",
-      "title": "Lawyer Linguists (European Parliament, Council of the European Union and European Commission)",
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Spanish-language lawyer-linguists/legal revisers",
       "institution": "EU-instellingen (EPSO)",
       "grade": "AD 7",
-      "location": "Brussels / Luxembourg",
-      "reference": "EPSO/AD/432/26",
-      "deadline": "2027-01-20T22:59:00Z",
-      "url": "https://selection.eu-careers.europa.eu/en/upcoming-selection-procedures",
-      "eu_now_url": "https://eu-now.com/vacancies/epso-ad-432-26",
-      "opens": "2026-12-09T22:59:00Z"
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Finnish-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Irish-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Italian-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Latvian-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Maltese-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Portuguese-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "selection.eu-careers.europa.eu",
+      "type": "Vast (EPSO-examen)",
+      "section": "epso",
+      "title": "Swedish-language lawyer-linguists/legal revisers",
+      "institution": "EU-instellingen (EPSO)",
+      "grade": "AD 7",
+      "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
+      "deadline": "2027-01-20T11:00:00Z",
+      "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Security Officer",
+      "institution": "European Union Agency for the Operational Management of Large-Scale IT Systems (eu-LISA)",
+      "grade": "AD 5",
+      "contract_type": "Temporary staff",
+      "location": "Tallinn, Estonia",
+      "deadline": "2027-01-22T10:59:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/security-officer-1_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
