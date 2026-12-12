@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-11T05:10:04+00:00",
+  "fetched_at": "2026-12-12T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,181 +13,25 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 137
+      "count": 134
     },
     "eu_now": {
       "ok": true,
-      "count": 117,
+      "count": 113,
       "upcoming": 1,
       "cast": 20,
-      "temporary": 96
+      "temporary": 92
     }
   },
-  "open_count": 166,
-  "luxembourg_count": 40,
+  "open_count": 163,
+  "luxembourg_count": 39,
   "section_counts": {
     "epso": 8,
-    "temporary": 137,
+    "temporary": 134,
     "cast": 20,
     "upcoming": 1
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-28_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "HR Assistant",
-      "institution": "European Data Protection Supervisor (EDPS)",
-      "grade": null,
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/hr-assistant-0_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Policy Officer",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/policy-officer-21_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Legal Assistant - Procurement and Grant procedures and support - Legal advice",
-      "institution": "European Commission",
-      "grade": "AST 1 - AST 3",
-      "contract_type": "Temporary staff",
-      "location": "Luxembourg, Luxembourg",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/legal-assistant-procurement-and-grant-procedures-and-support-legal-advice_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Administrative Agent",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/administrative-agent-33_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Logistics support agent",
-      "institution": "European Commission",
-      "grade": "FG I",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/logistics-support-agent_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Team Leader - Desk Officer for the Mediterranean and Black Sea",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/team-leader-2_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Administrative Agent",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/administrative-agent-34_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary - to the Unit",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-unit-2_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Archivist/Documentalist",
-      "institution": "European Commission",
-      "grade": "AST 1 - AST 9",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/archivistdocumentalist_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Translator",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Luxembourg, Luxembourg",
-      "deadline": "2026-12-11T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/translator-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Market infrastructure specialist",
-      "institution": "European Central Bank (ECB)",
-      "grade": null,
-      "contract_type": "Fixed-term contract",
-      "location": "Frankfurt, Germany",
-      "deadline": "2026-12-11T22:59:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/market-infrastructure-specialist_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
@@ -1037,6 +881,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Programme Officer",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-23T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/programme-officer-2_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Team Leader - IT Operations & Digital Workplace",
       "institution": "Agency for the Cooperation of Energy Regulators (ACER)",
       "grade": "AD 7 - AD 9",
@@ -1058,6 +915,19 @@
       "deadline": "2026-12-23T22:59:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/senior-policy-expert_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Project Assistant",
+      "institution": "European Commission",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2026-12-31T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/project-assistant_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1141,6 +1011,32 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Secretary - to the Head of Unit",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-04T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-head-unit-3_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Officer",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Luxembourg, Luxembourg",
+      "deadline": "2027-01-05T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-29_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Project Officer Airworthiness",
       "institution": "European Defence Agency (EDA)",
       "grade": "AD 9",
@@ -1175,6 +1071,32 @@
       "deadline": "2027-01-06T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/secretary-34_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "International Aid/Cooperation Officer - Country desk",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-06T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/international-aidcooperation-officer-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Legal Officer",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-06T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/legal-officer-16_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1323,6 +1245,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Security Agent",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-08T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/security-agent_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Policy Officer - Energy Infrastructure",
       "institution": "Agency for the Cooperation of Energy Regulators (ACER)",
       "grade": "AD 5",
@@ -1383,6 +1318,19 @@
       "deadline": "2027-01-11T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/administrative-support-agent-2_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Secretary",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "AST-SC 2 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-11T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-40_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1578,6 +1526,19 @@
       "deadline": "2027-01-15T11:00:00Z",
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/team-leader-press-and-media_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Director “Investment, growth and structural reforms”",
+      "institution": "European Commission",
+      "grade": "AD 14",
+      "contract_type": "Permanent official",
+      "location": "Brussels, Belgium",
+      "deadline": "2027-01-15T11:00:00Z",
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/director-investment-growth-and-structural-reforms_en"
     },
     {
       "source_site": "eu-careers.europa.eu",

@@ -1,11 +1,21 @@
 {
   "job": "esa",
-  "fetched_at": "2026-12-11T05:10:04+00:00",
+  "fetched_at": "2026-12-12T05:10:04+00:00",
   "source": "https://jobs.esa.int/search/",
   "employer": "ESA",
   "open_count": 26,
   "in_radius_count": 0,
   "open": [
+    {
+      "title": "Lead Industrialisation Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-Industrialisation-Engineer/1465378833/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "3 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-03T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
     {
       "title": "Thermal/Cryogenics Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-ThermalCryogenics-Engineer/1455956033/",
@@ -97,22 +107,22 @@
       "in_radius": false
     },
     {
-      "title": "Solar Generator Engineer (2 Positions)",
-      "url": "https://jobs.esa.int/job/Noordwijk-Solar-Generator-Engineer-%282-Positions%29/1463135233/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "31 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-31T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
       "title": "IT Platform Manager",
       "url": "https://jobs.esa.int/job/Noordwijk-IT-Platform-Manager/1463112333/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "1 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-01T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Soils and Minerals Applications Scientist",
+      "url": "https://jobs.esa.int/job/Frascati-Soils-and-Minerals-Applications-Scientist/1463072633/",
+      "location": "Frascati, IT",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -127,12 +137,12 @@
       "in_radius": false
     },
     {
-      "title": "Soils and Minerals Applications Scientist",
-      "url": "https://jobs.esa.int/job/Frascati-Soils-and-Minerals-Applications-Scientist/1463072633/",
-      "location": "Frascati, IT",
+      "title": "Solar Generator Engineer (2 Positions)",
+      "url": "https://jobs.esa.int/job/Noordwijk-Solar-Generator-Engineer-%282-Positions%29/1463135233/",
+      "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-10T22:59:00Z",
+      "closing_text": "31 December 2026 23:59 CET/CEST",
+      "deadline": "2026-12-31T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -177,6 +187,16 @@
       "in_radius": false
     },
     {
+      "title": "Lead System Security Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
+      "location": "Noordwijk, NL",
+      "contract": "Fixed-Term",
+      "closing_text": "3 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-03T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
       "title": "Radar Engineer",
       "url": "https://jobs.esa.int/job/Darmstadt-Radar-Engineer/1460768133/",
       "location": "Madrid, ES • Darmstadt, DE",
@@ -199,16 +219,6 @@
     {
       "title": "Lead Galileo PRS Receiver Engineer",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-Galileo-PRS-Receiver-Engineer/1460751933/",
-      "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "3 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-03T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead System Security Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
       "location": "Noordwijk, NL",
       "contract": "Fixed-Term",
       "closing_text": "3 January 2027 23:59 CET/CEST",
@@ -253,16 +263,6 @@
       "contract": "4 years, extendable to indefinite",
       "closing_text": "21 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-21T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "RF Payload Principal Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-RF-Payload-Principal-Engineer/1459295033/",
-      "location": "Madrid, ES • Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "11 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-11T22:59:00Z",
       "posted": null,
       "in_radius": false
     }

@@ -1,6 +1,6 @@
 {
   "job": "ses",
-  "fetched_at": "2026-12-11T05:10:24+00:00",
+  "fetched_at": "2026-12-12T05:10:20+00:00",
   "source": "https://careers.ses.com/search/?locationsearch=Betzdorf",
   "employer": "SES / LuxGovSat (Betzdorf)",
   "source_status": {
@@ -17,6 +17,26 @@
   "open_count": 67,
   "govsat_count": 0,
   "open": [
+    {
+      "title": "Senior Financial Analyst, IRIS2",
+      "url": "https://careers.ses.com/job/Betzdorf-Senior-Financial-Analyst%2C-IRIS2-L-6815/1449081033/",
+      "location": "Betzdorf, LU, L-6815",
+      "contract": null,
+      "closing_text": null,
+      "deadline": null,
+      "posted": "2026-12-12T22:59:00Z",
+      "govsat": false
+    },
+    {
+      "title": "(Senior) Engineer, Cyber Security and SecOps, IRIS2",
+      "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Cyber-Security-and-SecOps%2C-IRIS2/1416752233/",
+      "location": "Betzdorf, LU",
+      "contract": null,
+      "closing_text": null,
+      "deadline": null,
+      "posted": "2026-12-12T22:59:00Z",
+      "govsat": false
+    },
     {
       "title": "Head of Business Continuity Management",
       "url": "https://careers.ses.com/job/McLean-Head-of-Business-Continuity-Management-VA-22101/1447736933/",
@@ -665,26 +685,6 @@
       "closing_text": null,
       "deadline": null,
       "posted": "2026-11-14T22:59:00Z",
-      "govsat": false
-    },
-    {
-      "title": "(Senior) Engineer in Test Embedded Software, meoSphere",
-      "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer-in-Test-Embedded-Software%2C-meoSphere/1448244733/",
-      "location": "Betzdorf, LU",
-      "contract": null,
-      "closing_text": null,
-      "deadline": null,
-      "posted": "2026-11-13T22:59:00Z",
-      "govsat": false
-    },
-    {
-      "title": "(Senior) Engineer, Cyber Security and SecOps, IRIS2",
-      "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Cyber-Security-and-SecOps%2C-IRIS2/1416752233/",
-      "location": "Betzdorf, LU",
-      "contract": null,
-      "closing_text": null,
-      "deadline": null,
-      "posted": "2026-11-13T22:59:00Z",
       "govsat": false
     }
   ]
