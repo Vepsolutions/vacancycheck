@@ -1,9 +1,9 @@
 {
   "job": "esa",
-  "fetched_at": "2026-12-12T05:10:04+00:00",
+  "fetched_at": "2026-12-13T05:10:04+00:00",
   "source": "https://jobs.esa.int/search/",
   "employer": "ESA",
-  "open_count": 26,
+  "open_count": 25,
   "in_radius_count": 0,
   "open": [
     {
@@ -67,8 +67,8 @@
       "in_radius": false
     },
     {
-      "title": "Optoelectronics Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
+      "title": "Software Product Assurance Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Software-Product-Assurance-Engineer/1463532733/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 January 2027 23:59 CET/CEST",
@@ -87,8 +87,8 @@
       "in_radius": false
     },
     {
-      "title": "Software Product Assurance Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Software-Product-Assurance-Engineer/1463532733/",
+      "title": "Optoelectronics Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463524233/",
       "location": "Noordwijk, NL",
       "contract": "4 years, extendable to indefinite",
       "closing_text": "10 January 2027 23:59 CET/CEST",
@@ -103,26 +103,6 @@
       "contract": "4 years, extendable to indefinite",
       "closing_text": "15 January 2027 23:59 CET/CEST",
       "deadline": "2027-01-15T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "IT Platform Manager",
-      "url": "https://jobs.esa.int/job/Noordwijk-IT-Platform-Manager/1463112333/",
-      "location": "Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "1 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-01T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Soils and Minerals Applications Scientist",
-      "url": "https://jobs.esa.int/job/Frascati-Soils-and-Minerals-Applications-Scientist/1463072633/",
-      "location": "Frascati, IT",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "10 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -143,6 +123,26 @@
       "contract": "4 years, extendable to indefinite",
       "closing_text": "31 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-31T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "IT Platform Manager",
+      "url": "https://jobs.esa.int/job/Noordwijk-IT-Platform-Manager/1463112333/",
+      "location": "Noordwijk, NL",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "1 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-01T22:59:00Z",
+      "posted": null,
+      "in_radius": false
+    },
+    {
+      "title": "Soils and Minerals Applications Scientist",
+      "url": "https://jobs.esa.int/job/Frascati-Soils-and-Minerals-Applications-Scientist/1463072633/",
+      "location": "Frascati, IT",
+      "contract": "4 years, extendable to indefinite",
+      "closing_text": "10 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-10T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
@@ -177,18 +177,18 @@
       "in_radius": false
     },
     {
-      "title": "Ground Segment Product Engineer (2 posts)",
-      "url": "https://jobs.esa.int/job/Noordwijk-Ground-Segment-Product-Engineer-%282-posts%29/1384915633/",
-      "location": "Harwell, GB • Noordwijk, NL",
-      "contract": "4 years, extendable to indefinite",
-      "closing_text": "12 December 2026 23:59 CET/CEST",
-      "deadline": "2026-12-12T22:59:00Z",
+      "title": "Lead System Security Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
+      "location": "Noordwijk, NL",
+      "contract": "Fixed-Term",
+      "closing_text": "3 January 2027 23:59 CET/CEST",
+      "deadline": "2027-01-03T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
     {
-      "title": "Lead System Security Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-System-Security-Engineer/1460749833/",
+      "title": "Lead User Terminal Engineer",
+      "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
       "location": "Noordwijk, NL",
       "contract": "Fixed-Term",
       "closing_text": "3 January 2027 23:59 CET/CEST",
@@ -203,16 +203,6 @@
       "contract": "Fixed-Term",
       "closing_text": "16 December 2026 23:59 CET/CEST",
       "deadline": "2026-12-16T22:59:00Z",
-      "posted": null,
-      "in_radius": false
-    },
-    {
-      "title": "Lead User Terminal Engineer",
-      "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
-      "location": "Noordwijk, NL",
-      "contract": "Fixed-Term",
-      "closing_text": "3 January 2027 23:59 CET/CEST",
-      "deadline": "2027-01-03T22:59:00Z",
       "posted": null,
       "in_radius": false
     },
