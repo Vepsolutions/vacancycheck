@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-13T05:10:05+00:00",
+  "fetched_at": "2026-12-14T05:10:04+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,38 +13,25 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 134
+      "count": 133
     },
     "eu_now": {
       "ok": true,
-      "count": 113,
+      "count": 120,
       "upcoming": 1,
       "cast": 20,
-      "temporary": 92
+      "temporary": 99
     }
   },
-  "open_count": 163,
+  "open_count": 162,
   "luxembourg_count": 39,
   "section_counts": {
     "epso": 8,
-    "temporary": 134,
+    "temporary": 133,
     "cast": 20,
     "upcoming": 1
   },
   "open": [
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Security Officer",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": "2026-12-13T11:00:00Z",
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/security-officer-0_en"
-    },
     {
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
