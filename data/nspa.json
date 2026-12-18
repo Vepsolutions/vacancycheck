@@ -1,14 +1,14 @@
 {
   "job": "nspa",
-  "fetched_at": "2026-12-17T05:10:16+00:00",
+  "fetched_at": "2026-12-18T05:10:15+00:00",
   "source": "https://nspa-nato.career.emply.com/vacancies",
   "sections_found": "discovered",
   "counts": {
-    "open": 31,
+    "open": 33,
     "internal": 0,
     "closed": 104
   },
-  "open_count": 20,
+  "open_count": 21,
   "open": [
     {
       "section": "open",
@@ -348,6 +348,27 @@
     },
     {
       "section": "open",
+      "title": "OS129/15:A2: Logistics Officer (Base Services) - Project Execution Section",
+      "location": "Luxembourg",
+      "deadline": "2027-01-17T22:59:00Z",
+      "deadline_text": "2027-01-17T22:59:00.000Z",
+      "published": "2026-12-17T08:53:09.4259993Z",
+      "url": "https://nspa-nato.career.emply.com/ad/os129-15a2-logistics-officer-base-services-project-execution-section/kqixli",
+      "id": "35369378-eb75-4155-88b6-0dd8cd89ecf6",
+      "ref": "OS129",
+      "ref_no": "2025_00868",
+      "grade": "NATO grade 15:A2",
+      "category": "Engineering, Logistics, Operations, Planning and Management",
+      "duty_location": "Luxembourg - Capellen",
+      "status": "Receiving applications until deadline",
+      "who_can_apply": "NATO Civilian Staff and external candidates who are nationals of a NATO member country are invited to apply.",
+      "min_education": "University degree (Bachelor)",
+      "publication_type": "Current publication",
+      "job_description_pdf": "https://nspa-nato.career.emply.com/api/integration/v2/files/12a1c95a-03e5-4b3e-8aa6-c6e786ddd3ca/content",
+      "summary": "Post No [job.position_number]/ Ref. No [job.ref._no.]\nJOB DESCRIPTION (See link to the full job description in the blue box)\n- University degree in a relevant field.\n- No less than four years’ experience in a relevant or comparable role.\n- Proven experience in Project management with extensive knowledge in methodologies such as PRINCE2®, PMI or equivalent.\n- Good knowledge of the Agency's activities and role within NATO.\n- Experience in business and technical report writing and administration of contracts.\n- Knowledge of QA standards and policies.\n- Experience in technical management of NATO projects and/or similar experience.\n- NATO's two official languages are English and French. The work of this post is mainly conducted in English, therefore fluency in that language is essential and working knowledge of French is desirable.\nWHAT DO WE OFFER?\n- Multicultural environment\n- Initial three year contract with competitive monthly tax-free salary (subject to Article 19 of the Ottawa agreement on exemption of Taxation)\n- Additional benefits for expatriate staff including expatriation and education allowances (where applicable) and additional home leave\n- Excellent health coverage\n- Great work/life balance\n- Generous annual leave of 6 weeks plus official holidays\n- Pension Scheme\nPOST DETAILS\n- Basic monthly salary: EUR 7 849.98, tax free - before insurance and pension contributions.\n- This post is deployable. The incumbent of this post may be required to deploy or may be assigned t"
+    },
+    {
+      "section": "open",
       "title": "PC001: Head of Office - Corporate Services Procurement",
       "location": "Luxembourg",
       "deadline": "2027-01-17T22:59:00Z",
@@ -607,6 +628,28 @@
       "publication_type": "Current publication",
       "job_description_pdf": "https://nspa-nato.career.emply.com/api/integration/v2/files/8d9df46b-0713-4ec9-8f57-4f2f79e1a9d0/content",
       "summary": "Post No [job.position_number]/ Ref. No [job.ref._no.]\nJOB DESCRIPTION - (See link to the full job description in the blue blox)\n- University degree (preferably in computer sciences) or equivalent education. \n- A minimum of five years of experience in the information systems field, of which at least three years in an IT/IS technical field dealing with Red Hat Enterprise Linux (RHEL) server Operating System and the whole technology suite required to manage and operate them in complex, security-critical environments (RHEL server, workstation, satellite and insight). \n- Broad technical background in the area of IT. \n- Ability to communicate clearly and effectively, both orally and in writing, in technical and non-technical areas with technicians and non-technical managers particularly in trying circumstances. \n- Proven ability to analyze and document IT concepts and architectures. \n- Sound digital literacy with experience in using office automation systems and software applications, e.g. Microsoft Office Suite (Word, Excel, and PowerPoint).\n- Very good knowledge of VMWare ESXi, VSphere and knowledge of other VMWare technologies. \n- Very good knowledge of OpenLDAP. \n- Good IT architecture and design knowledge: Databases, Operating Systems, Networks, Cloud, Unified Communications, Recovery, Backup, Federation and Identity Management. \n- Proven ability to translate a strategy into actionable and measurable items. \n- Good knowledge of IT security concepts and their implementation.\n- "
+    },
+    {
+      "section": "open",
+      "title": "LD045: Technical Officer",
+      "location": "Luxembourg",
+      "deadline": "2026-12-16T22:59:00Z",
+      "deadline_text": "16-12-2026",
+      "published": "2026-11-27T09:33:23.9320081Z",
+      "url": "https://nspa-nato.career.emply.com/ad/ld045-technical-officer/sie9t7",
+      "id": "49c725e8-acbc-458a-80f6-a3b271ec2d87",
+      "deadline_parsed_from_text": true,
+      "ref": "LD045",
+      "ref_no": "2026_00688",
+      "grade": "NATO grade 15:A2",
+      "category": "Programme Management",
+      "duty_location": "Luxembourg - Capellen",
+      "status": "Candidates evaluation ongoing",
+      "who_can_apply": "NATO Civilian Staff and external candidates who are nationals of a NATO member country are invited to apply.",
+      "min_education": "University degree (Bachelor) or equivalent",
+      "publication_type": "Current publication",
+      "job_description_pdf": "https://nspa-nato.career.emply.com/api/integration/v2/files/f76c68cb-8c7b-4551-9b58-56a4c1f5e4d4/content",
+      "summary": "Post No [job.position_number]/ Ref. No [job.ref._no.]\nJOB DESCRIPTION (See link to the full job description in the blue box)\n- University degree or equivalent. \n- At least three years of experience in logistics management and life cycle management of CIS and/or FP systems. \n- Ability to deal with national representatives at all levels. \n- Good knowledge of NSPA's customer funding frameworks. \n- Good understanding of NSPA's operational and administrative funding processes. \n- Good understanding of NSPA strategy and business models. \n- Experience in using project management methods and tools. \n- Knowledge of military CIS and FP systems. \n- Ability to read and write technical documentation.\nWHAT DO WE OFFER?\n- Multicultural environment\n- Initial three year contract with competitive monthly tax-free salary (subject to Article 19 of the Ottawa agreement on exemption of Taxation)\n- Additional benefits for expatriate staff including expatriation and education allowances (where applicable) and additional home leave\n- Excellent health coverage\n- Great work/life balance\n- Generous annual leave of 6 weeks plus official holidays\n- Pension Scheme\nPOST DETAILS\n- Basic monthly salary: EUR 7 849.98, tax free - before insurance and pension contributions.\nHOW TO APPLY?\nAll candidates (internal and external) should refer to the FAQs before applying.\nNSPA internal candidates must submit additionally their latest completed performance report.\nNSPA staff members of the same grade can submit a tran"
     },
     {
       "section": "open",

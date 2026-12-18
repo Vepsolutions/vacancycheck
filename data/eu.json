@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-17T05:10:05+00:00",
+  "fetched_at": "2026-12-18T05:10:04+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,21 +13,21 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 135
+      "count": 136
     },
     "eu_now": {
       "ok": true,
-      "count": 114,
+      "count": 118,
       "upcoming": 1,
       "cast": 20,
-      "temporary": 93
+      "temporary": 97
     }
   },
-  "open_count": 164,
+  "open_count": 165,
   "luxembourg_count": 40,
   "section_counts": {
     "epso": 8,
-    "temporary": 135,
+    "temporary": 136,
     "cast": 20,
     "upcoming": 1
   },
@@ -119,71 +119,6 @@
       "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
       "deadline": "2027-01-20T11:00:00Z",
       "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Head of Sector - Situational Assessment Sector",
-      "institution": "European Border and Coast Guard Agency (FRONTEX)",
-      "grade": "AD 10",
-      "contract_type": "Temporary staff",
-      "location": "Warsaw, Poland",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/head-sector-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary",
-      "institution": "European Commission",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-32_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Document Management Agent",
-      "institution": "European Commission",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/document-management-agent-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Information and Communication Officer - Campaign manager",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/information-and-communication-officer-campaign-manager_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Assistant - Marchés publics",
-      "institution": "Court of Justice of the European Union (CJEU)",
-      "grade": "AST 3 - AST 9",
-      "contract_type": "Permanent official",
-      "location": "Luxembourg, Luxembourg",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/assistant-1_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -631,19 +566,6 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
-      "title": "Policy Assistant",
-      "institution": "European Commission",
-      "grade": "FG III",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/policy-assistant-4_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
       "title": "Secretary",
       "institution": "European External Action Service (EEAS)",
       "grade": "AST-SC 1 - AST-SC 6",
@@ -678,6 +600,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/information-and-communication-assistant-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Assistant",
+      "institution": "European Commission",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-assistant-4_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1073,19 +1008,6 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
-      "title": "Case Handler Officer",
-      "institution": "European Commission",
-      "grade": "AD 5 - AD 7",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/case-handler-officer-6_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
       "title": "Secretary",
       "institution": "European Commission",
       "grade": "AST-SC 1 - AST-SC 2",
@@ -1094,6 +1016,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/secretary-42_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Case Handler Officer",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/case-handler-officer-6_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1250,6 +1185,32 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/policy-officer-31_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Officer",
+      "institution": "European Commission",
+      "grade": "AD 5 - AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-33_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Assistant administrative",
+      "institution": "European Commission",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/assistant-administrative-0_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1463,6 +1424,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Language Editor - Finnish language",
+      "institution": "European Commission",
+      "grade": "AST 1 - AST 3",
+      "contract_type": "Temporary staff",
+      "location": "Luxembourg, Luxembourg",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/language-editor-finnish-language_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Project Officer Collaborative Procurement of Equipment and Supplies",
       "institution": "European Defence Agency (EDA)",
       "grade": "AD 9 - AD 10",
@@ -1510,6 +1484,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/policy-officer-32_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Project manager - Project Manager for Digital Learning and Training Management Solutions",
+      "institution": "European Border and Coast Guard Agency (FRONTEX)",
+      "grade": "AD 7",
+      "contract_type": "Temporary staff",
+      "location": "Warsaw, Poland",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/project-manager-0_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1619,6 +1606,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Secretary - to the Unit",
+      "institution": "European Commission",
+      "grade": "AST-SC 1 - AST-SC 2",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/secretary-unit-4_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Seconded national expert (SNE) - Capability Seconded National Expert",
       "institution": "European Border and Coast Guard Agency (FRONTEX)",
       "grade": "Application deadline: 15 January 2027",
@@ -1692,6 +1692,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/traineeship-positions_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Digital Solutions Officer",
+      "institution": "European Training Foundation (ETF)",
+      "grade": "AST 4",
+      "contract_type": "Temporary staff",
+      "location": "Turin, Italy",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/digital-solutions-officer_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
