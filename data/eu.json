@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-21T05:10:04+00:00",
+  "fetched_at": "2026-12-22T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,21 +13,21 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 133
+      "count": 138
     },
     "eu_now": {
       "ok": true,
-      "count": 123,
+      "count": 115,
       "upcoming": 1,
       "cast": 20,
-      "temporary": 102
+      "temporary": 94
     }
   },
-  "open_count": 162,
+  "open_count": 167,
   "luxembourg_count": 41,
   "section_counts": {
     "epso": 8,
-    "temporary": 133,
+    "temporary": 138,
     "cast": 20,
     "upcoming": 1
   },
@@ -119,110 +119,6 @@
       "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
       "deadline": "2027-01-20T11:00:00Z",
       "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Administrative Agent",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/administrative-agent-35_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary / Administrative Agent",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG II",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-administrative-agent_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "IT Solution Architect",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/it-solution-architect_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-35_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Assistant - Market Assistant",
-      "institution": "European Commission",
-      "grade": "AST 1 - AST 3",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/assistant-2_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-36_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Secretary - to the Director",
-      "institution": "European Commission",
-      "grade": "AST-SC 1 - AST-SC 2",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/secretary-director-1_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Procurement Officer",
-      "institution": "European External Action Service (EEAS)",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/procurement-officer-0_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -405,19 +301,6 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/secretary-39_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Programme Officer",
-      "institution": "European Commission",
-      "grade": "FG IV",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/programme-officer-2_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -613,6 +496,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/policy-officer-34_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Programme Officer",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/programme-officer-2_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1086,6 +982,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Policy Officer - Defence Innovation",
+      "institution": "European Commission",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-35_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Administrative Agent - Secretary to the Childcare Services",
       "institution": "European Commission",
       "grade": "Application deadline: 8 January 2027",
@@ -1094,6 +1003,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/administrative-agent-37_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "HRM Assistant - HR Correspondent Team",
+      "institution": "European Commission",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/hrm-assistant-3_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1185,6 +1107,32 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/legal-and-policy-assistant-1_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Document Management Officer - Information Management Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/document-management-officer-0_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Policy Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG IV",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/policy-officer-36_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1346,6 +1294,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "HRM Assistant - Personnel policy & processes",
+      "institution": "European Commission",
+      "grade": "AST 1 - AST 3",
+      "contract_type": "Temporary staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/hrm-assistant-4_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Project Officer Collaborative Procurement of Equipment and Supplies",
       "institution": "European Defence Agency (EDA)",
       "grade": "AD 9 - AD 10",
@@ -1432,6 +1393,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/it-security-assistant-2_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Finance and Contracts Assistant - Team Leader - Finance and Contracts Assistant",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "AST 1 - AST 9",
+      "contract_type": "Permanent official",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/finance-and-contracts-assistant-7_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1536,6 +1510,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/secretary-unit-4_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Registry Control Officer",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "AST 1 - AST 9",
+      "contract_type": "Permanent official",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/registry-control-officer_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1658,6 +1645,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Supervision Officer",
+      "institution": "European Securities and Markets Authority (ESMA)",
+      "grade": "Application deadline: 22 January 2027",
+      "contract_type": "Contract staff",
+      "location": "Paris, France",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/supervision-officer_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Corporate Applications Senior Specialist",
       "institution": "European University Institute EUI",
       "grade": "FG IV",
@@ -1666,6 +1666,45 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/corporate-applications-senior-specialist_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Finance Specialist (M/F)",
+      "institution": "European Centre for Disease Prevention and Control (ECDC)",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Stockholm, Sweden",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/finance-specialist-mf_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Assistant - Internal Audit",
+      "institution": "Fusion for Energy (F4E)",
+      "grade": "Application deadline: 28 January 2027",
+      "contract_type": "Temporary staff",
+      "location": "Barcelona, Spain",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/assistant-3_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Security Assistant",
+      "institution": "European External Action Service (EEAS)",
+      "grade": "FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/security-assistant-0_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1684,6 +1723,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Communication Specialist - Programme Information and Reporting Assistant",
+      "institution": "Chips Joint Undertaking",
+      "grade": "FG III - FG III",
+      "contract_type": "Contract staff",
+      "location": "Brussels, Belgium",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/communication-specialist_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Seconded national expert (SNE)",
       "institution": "European Border and Coast Guard Agency (FRONTEX)",
       "grade": "Application deadline: 15 February 2027",
@@ -1697,6 +1749,19 @@
       "source_site": "eu-careers.europa.eu",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
+      "title": "Seconded national expert (SNE) - Seconded National Expert - Analyst",
+      "institution": "European Border and Coast Guard Agency (FRONTEX)",
+      "grade": "Application deadline: 15 February 2027",
+      "contract_type": "Seconded national experts",
+      "location": "Warsaw, Poland",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-15_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
       "title": "Interpreter - Permanent call for applications",
       "institution": "Court of Justice of the European Union (CJEU)",
       "grade": "AD 5 - AD 7",
@@ -1705,6 +1770,19 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/interpreter-4_en"
+    },
+    {
+      "source_site": "eu-careers.europa.eu",
+      "type": "Tijdelijk/contractueel",
+      "section": "temporary",
+      "title": "Seconded national expert (SNE)",
+      "institution": "European Union Agency for Cybersecurity (ENISA)",
+      "grade": "Application deadline: 31 December 2027",
+      "contract_type": "Seconded national experts",
+      "location": "Athens, Greece",
+      "deadline": null,
+      "always_open": false,
+      "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-3_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
@@ -1770,19 +1848,6 @@
       "deadline": null,
       "always_open": false,
       "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-2_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Seconded national expert (SNE)",
-      "institution": "European Union Agency for Cybersecurity (ENISA)",
-      "grade": "Application deadline: 1 January 2029",
-      "contract_type": "Seconded national experts",
-      "location": "Athens, Greece",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-3_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
