@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2026-12-31T05:10:04+00:00",
+  "fetched_at": "2027-01-01T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,7 +13,7 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 131
+      "count": 130
     },
     "eu_now": {
       "ok": true,
@@ -121,16 +121,14 @@
       "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
     },
     {
-      "source_site": "eu-careers.europa.eu",
+      "source_site": "eu-now.com (links naar eu-careers.europa.eu)",
       "type": "Tijdelijk/contractueel",
       "section": "temporary",
       "title": "Project Assistant",
       "institution": "European Commission",
       "grade": "FG III",
-      "contract_type": "Contract staff",
       "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
+      "deadline": "2027-12-31T22:59:00Z",
       "url": "https://eu-careers.europa.eu/jobs/project-assistant_en"
     },
     {
