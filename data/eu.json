@@ -1,6 +1,6 @@
 {
   "job": "eu",
-  "fetched_at": "2027-01-01T05:10:05+00:00",
+  "fetched_at": "2027-01-02T05:10:05+00:00",
   "sources": {
     "epso": "https://selection.eu-careers.europa.eu/en/open-competition-permanent-staff",
     "eu_careers": "https://eu-careers.europa.eu/jobs_en",
@@ -13,21 +13,21 @@
     },
     "eu_careers": {
       "ok": true,
-      "count": 130
+      "count": 128
     },
     "eu_now": {
       "ok": true,
-      "count": 117,
+      "count": 114,
       "upcoming": 1,
       "cast": 20,
-      "temporary": 96
+      "temporary": 93
     }
   },
-  "open_count": 160,
+  "open_count": 157,
   "luxembourg_count": 42,
   "section_counts": {
     "epso": 8,
-    "temporary": 131,
+    "temporary": 128,
     "cast": 20,
     "upcoming": 1
   },
@@ -119,43 +119,6 @@
       "location": "Brussels (Belgium), Luxembourg (Luxembourg), Strasbourg (France)",
       "deadline": "2027-01-20T11:00:00Z",
       "url": "https://selection.eu-careers.europa.eu/en/apply-lawyer-linguists-legal-revisers-competitions-ad7"
-    },
-    {
-      "source_site": "eu-now.com (links naar eu-careers.europa.eu)",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Project Assistant",
-      "institution": "European Commission",
-      "grade": "FG III",
-      "location": "Brussels, Belgium",
-      "deadline": "2027-12-31T22:59:00Z",
-      "url": "https://eu-careers.europa.eu/jobs/project-assistant_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Social Worker",
-      "institution": "European Commission",
-      "grade": "FG III",
-      "contract_type": "Contract staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/social-worker_en"
-    },
-    {
-      "source_site": "eu-careers.europa.eu",
-      "type": "Tijdelijk/contractueel",
-      "section": "temporary",
-      "title": "Head of Operations - Head of Scientific Operations Unit",
-      "institution": "Global Health EDCTP3 Joint Undertaking",
-      "grade": "AD 11 - AD 11",
-      "contract_type": "Temporary staff",
-      "location": "Brussels, Belgium",
-      "deadline": null,
-      "always_open": false,
-      "url": "https://eu-careers.europa.eu/jobs/head-operations_en"
     },
     {
       "source_site": "eu-careers.europa.eu",
